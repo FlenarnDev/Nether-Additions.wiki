@@ -5,6 +5,6 @@ Nether Additions is a mod meant to subtly expand on the Nether, no massive overh
 ## Sub-pages:
 
 * Technical details
-* Items
+* [Items](https://github.com/FlenarnTemp/Nether-Additions/wiki/Items)
 * Features
 
